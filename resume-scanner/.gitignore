@@ -1,0 +1,28 @@
+# Environment variables - NEVER commit this file
+.env
+.env.*
+
+# SonarQube - contains sensitive tokens
+sonar-project.properties
+
+# Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# SonarQube analysis cache
+.sonar/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,62 @@
+
+# Rapport de Projet : Analyseur de CV par IA (AI-Powered Resume Scanner)
+
+## 1. Présentation du Projet
+
+Ce projet consiste à créer une application web interactive permettant d'analyser la pertinence d'un CV par rapport à une offre d'emploi spécifique. Grâce à l'intelligence artificielle, l'application identifie les points forts du candidat et les compétences manquantes, offrant ainsi un guide personnalisé pour améliorer son profil.
+
+## 2. Objectifs Techniques
+
+* **Extraction de données :** Conversion automatique de fichiers PDF en texte brut.
+* **Analyse Intelligente :** Utilisation de modèles de langage (LLMs) pour comparer le profil du candidat aux exigences du poste (Job Description).
+* **Interface Utilisateur :** Création d'une interface intuitive, responsive et moderne.
+
+## 3. Stack Technique (Gratuit & Open Source)
+
+| Composant | Technologie | Rôle |
+| --- | --- | --- |
+| **Langage** | Python 3.x | Logique métier et backend. |
+| **Backend** | Flask | Gestion des requêtes HTTP et API. |
+| **Traitement** | `pdfplumber` | Extraction de texte depuis les fichiers PDF. |
+| **Intelligence Artificielle** | Google Gemini API | Analyse sémantique et notation (scoring). |
+| **Frontend** | HTML5, CSS3, Tailwind CSS | Interface utilisateur esthétique et moderne. |
+| **Interactivité** | JavaScript (Fetch API) | Communication asynchrone entre le frontend et le backend. |
+
+## 4. Flux de travail (Workflow)
+
+1. **Entrée :** L'utilisateur télécharge son CV (PDF) et colle la description de l'offre (Job Description).
+2. **Traitement Backend :**
+* Extraction du texte du PDF via `pdfplumber`.
+* Construction d'un "Prompt" structuré envoyé à l'IA Gemini.
+
+
+3. **Réponse :** L'IA retourne un objet JSON contenant : le score de correspondance, les compétences acquises et les lacunes à combler.
+4. **Affichage Frontend :** Mise à jour dynamique de l'interface (via JS) pour afficher les résultats sous forme de cartes (cards) élégantes.
+
+## 5. Structure du Projet
+
+```text
+resume-scanner/
+├── app.py              # Cœur du backend (Flask)
+├── requirements.txt    # Dépendances (Flask, pdfplumber, google-generativeai)
+├── static/
+│   ├── css/style.css   # Styles personnalisés (Tailwind)
+│   └── js/main.js      # Logique JavaScript (Appels API)
+└── templates/
+    └── index.html      # Interface principale
+
+```
+
+## 6. Plan d'Exécution (5 à 7 jours)
+
+* **Jour 1 :** Configuration de l'environnement, installation des bibliothèques et script d'extraction PDF.
+* **Jour 2 :** Connexion à l'API Google Gemini et tests de prompts.
+* **Jour 3 :** Développement de l'interface utilisateur avec Tailwind CSS.
+* **Jour 4 :** Intégration du frontend et du backend (Fetch API).
+* **Jour 5 :** Amélioration UX (indicateurs de chargement) et déploiement sur Render ou Railway.
+
+## 7. Déploiement
+
+Le projet sera hébergé sur des plateformes offrant des services gratuits (Free Tier) tels que **Render** ou **Railway**, garantissant une mise en ligne accessible sans aucun coût financier.
+
+---
